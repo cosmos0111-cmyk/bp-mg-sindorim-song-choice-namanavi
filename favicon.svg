@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>신도림 가라오케 찐후기</title>
+  <rect width="64" height="64" rx="13" fill="hsl(301 51% 34%)"/>
+  <path d="M64 0v26L38 0Z" fill="hsl(3 68% 59%)" opacity="0.16"/>
+  <g transform="rotate(90 32 32)"><circle cx="32" cy="32" r="17" fill="none" stroke="hsl(301 24% 96%)" stroke-width="8"/><circle cx="32" cy="32" r="7" fill="hsl(3 68% 59%)"/></g>
+</svg>
